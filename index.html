@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY PORTFOLIO</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header>
+    <nav>
+        <h2>Portfolio</h2>
+
+        <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+        <ul id="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <h1>My Portfolio</h1>
+    <p>Cyber Forensic Student</p>
+</header>
+
+<img src="portfolio image.jpg" alt="Profile Picture" class="profile-img">
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>I am a cyber forensic student with a passion for technology and security.</p>
+    <p>Welcome to my portfolio!</p>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <ul>
+        <br>Cyber Forensics<br>
+        <br>Network Security<br>
+        <br>Programming<br>
+    </ul>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Name" required>
+
+        <br><br>
+
+        <input type="email" id="email" placeholder="Email" required>
+
+        <br><br>
+
+        <textarea id="message" placeholder="Message" required></textarea>
+
+        <br><br>
+
+        <button type="submit">Send</button>
+    </form>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
