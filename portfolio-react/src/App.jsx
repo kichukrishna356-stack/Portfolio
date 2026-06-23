@@ -1,7 +1,5 @@
-
 import { useState } from "react";
 import profile from "./assets/portfolio image.jpg";
-
 export default function App() {
   const [menuOpen, setMenuOpen] = useState(false);
 
@@ -60,30 +58,60 @@ export default function App() {
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
 
         {/* IMAGE CARD */}
-        <div className="bg-white rounded-3xl overflow-hidden shadow-xl hover:scale-105 transition-all duration-300">
-          <img
-            src={profile}
-            alt="Profile"
-            className="w-full h-full object-cover"
-          />
-        </div>
+        <div className="rounded-3xl overflow-hidden shadow-xl hover:scale-105 transition-all duration-300">
+  <img
+    src={profile}
+    alt="Profile"
+    className="w-full h-full object-cover"
+  />
+</div>
 
         {/* HERO CARD */}
-        <div className="bg-[#cdb7ff] rounded-3xl p-8 flex flex-col justify-center shadow-xl">
+<div className="bg-[#cdb7ff] rounded-3xl p-6 md:p-8 lg:p-12 shadow-xl relative overflow-hidden flex flex-col justify-center min-h-[450px]">
 
-          <h1 className="text-6xl md:text-8xl font-bold text-white">
-            Portfolio
-          </h1>
+  <div className="absolute top-6 right-6 text-4xl text-white/40">
+    ✦ ✦
+  </div>
 
-          <p className="mt-4 text-xl">
-            Cyber Forensics Student
-          </p>
+  <div className="absolute bottom-6 left-6 text-5xl text-white/30">
+    ✦
+  </div>
 
-          <p className="mt-2">
-            Digital Investigator • Security Enthusiast
-          </p>
+  <p className="uppercase tracking-[4px] text-sm mb-4 text-white/80">
+    Cyber Forensics Student
+  </p>
 
-        </div>
+  <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black text-white leading-tight">
+    Krishna
+  </h1>
+
+  <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black text-white leading-tight">
+    Manoj
+  </h1>
+
+  <p className="mt-6 text-base md:text-lg text-white">
+    Data Analyst • Programmer • Cybersecurity Enthusiast
+  </p>
+
+  <div className="flex flex-wrap gap-4 mt-8">
+
+    <a
+      href="#projects"
+      className="bg-black text-white px-6 py-3 rounded-full hover:scale-105 transition-all duration-300"
+    >
+      View Projects
+    </a>
+
+    <a
+      href="#contact"
+      className="bg-white text-black px-6 py-3 rounded-full hover:scale-105 transition-all duration-300"
+    >
+      Contact Me
+    </a>
+
+  </div>
+
+</div>
 
         {/* ABOUT */}
         <div
@@ -97,7 +125,7 @@ export default function App() {
           <p>
             I am a Cyber Forensics student passionate about
             cybersecurity, ethical hacking, digital investigations,
-            malware analysis and technology.
+            malware analysis, data analytics and technology.
           </p>
         </div>
 
@@ -113,16 +141,20 @@ export default function App() {
 
           <div className="space-y-3">
 
-            <div className="bg-white p-4 rounded-xl hover:scale-105 transition-all">
+            <div className="bg-white p-4 rounded-xl shadow hover:scale-105 transition-all">
               Cyber Forensics
             </div>
 
-            <div className="bg-white p-4 rounded-xl hover:scale-105 transition-all">
+            <div className="bg-white p-4 rounded-xl shadow hover:scale-105 transition-all">
               Network Security
             </div>
 
-            <div className="bg-white p-4 rounded-xl hover:scale-105 transition-all">
+            <div className="bg-white p-4 rounded-xl shadow hover:scale-105 transition-all">
               Programming
+            </div>
+
+            <div className="bg-white p-4 rounded-xl shadow hover:scale-105 transition-all">
+              Data Analysis
             </div>
 
           </div>
@@ -141,15 +173,15 @@ export default function App() {
 
           <div className="space-y-3">
 
-            <div className="bg-white p-4 rounded-xl hover:scale-105 transition-all">
-              Digital Forensics Case Study
-            </div>
+            <div className="bg-white p-4 rounded-xl shadow hover:scale-105 transition-all">
+  Data Analysis and Visualization Dashboard
+</div>
 
-            <div className="bg-white p-4 rounded-xl hover:scale-105 transition-all">
+            <div className="bg-white p-4 rounded-xl shadow hover:scale-105 transition-all">
               Malware Investigation
             </div>
 
-            <div className="bg-white p-4 rounded-xl hover:scale-105 transition-all">
+            <div className="bg-white p-4 rounded-xl shadow hover:scale-105 transition-all">
               Network Security Analysis
             </div>
 
@@ -207,8 +239,58 @@ export default function App() {
 
         </div>
 
-      </div>
-
     </div>
-  );
+  
+
+    {/* FOOTER */}
+<footer className="mt-10 bg-white/20 backdrop-blur-md rounded-3xl p-6 text-center text-white shadow-xl">
+
+  <h3 className="text-2xl font-bold mb-2">
+    Krishna Manoj
+  </h3>
+
+  <p className="mb-3">
+    Cyber Forensics Student | Data Analyst | Programmer
+  </p>
+
+  <div className="flex justify-center gap-6 mb-3">
+
+    <a
+      href="https://github.com/kichukrishna356-stack"
+      target="_blank"
+      rel="noreferrer"
+      className="hover:text-purple-300 transition"
+    >
+      GitHub
+    </a>
+
+    <a
+      href="#"
+      className="hover:text-purple-300 transition"
+    >
+      LinkedIn
+    </a>
+
+    <a
+      href="mailto:yourmail@gmail.com"
+      className="hover:text-purple-300 transition"
+    >
+      Email
+    </a>
+
+  </div>
+
+  <p className="text-sm opacity-80">
+    © 2026 Krishna Manoj. All Rights Reserved.
+  </p>
+
+</footer> 
+
+
+</div>
+
+  ); 
+
 }
+
+
